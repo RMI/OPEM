@@ -23,11 +23,11 @@ INSTRUCTIONS FOR OPTION 1:
 Clone this repo to your local machine:
 
 ```
-git clone https://github.com/zacharyschmidt/opem.git
+git clone https://github.com/RMI/OPEM.git
 ``` 
 or
 ```
-git clone git@github.com:zacharyschmidt/opem.git
+git clone git@github.com:RMI/OPEM.git
 ```
 
 Once you have a local copy of the repo, navigate to the same directory as the setup.py file and create a virtual environment:
